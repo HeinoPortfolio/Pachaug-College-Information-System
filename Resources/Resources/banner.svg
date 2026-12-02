@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 200" width="1200" height="200">
+<svg xmlns="http://www.w3.org/2000/svg"  viewBox="0 0 1200 200" width="1200" height="200">
   <defs>
     <clipPath id="banner-clip">
       <rect width="1200" height="200" rx="16" ry="16" />
