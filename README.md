@@ -1,3 +1,5 @@
+<img src="https://github.com/HeinoPortfolio/Pachaug-College-Information-System/blob/main/Resources/Resources/Banner.png" alt="Pachaug College Information System Banner" width="100%">
+
 # Pachaug College Information System (PaCIS)
 
 A self-contained, 100% offline-first Flutter mobile application designed to help college students organize their semester syllabi, track upcoming assessments, manage study notes, and filter weekly deadlines without relying on slow web portals.
