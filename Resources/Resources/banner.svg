@@ -1,0 +1,178 @@
+<svg xmlns="http://w3.org" viewBox="0 0 1200 200" width="1200" height="200">
+  <defs>
+    <!-- Rounded Banner Clip Path -->
+    <clipPath id="banner-clip">
+      <rect width="1200" height="200" rx="16" ry="16" />
+    </clipPath>
+
+    <!-- Subtle Sky & Horizon Glows -->
+    <linearGradient id="bg-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0b1626" />
+      <stop offset="85%" stop-color="#102138" />
+      <stop offset="100%" stop-color="#132946" />
+    </linearGradient>
+
+    <linearGradient id="dome-fill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0eb5dc" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#0c1829" stop-opacity="0.6" />
+    </linearGradient>
+
+    <linearGradient id="glass-fill" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0eb5dc" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#0eb5dc" stop-opacity="0.08" />
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#banner-clip)">
+    <!-- Background -->
+    <rect id="sky" width="1200" height="200" fill="url(#bg-grad)" />
+
+    <!-- Ambient Horizon Hills -->
+    <path d="M 0,175 Q 250,155 550,172 T 1200,165 L 1200,200 L 0,200 Z" fill="#132a47" opacity="0.55" />
+
+    <!-- Ambient Stars / Dots -->
+    <g id="stars">
+      <circle cx="534" cy="27" r="1.5" fill="#0eb5dc" />
+      <circle cx="534" cy="54" r="1.5" fill="#eb7682" />
+      <circle cx="678" cy="27" r="1.5" fill="#0eb5dc" />
+      <circle cx="755" cy="29" r="1.5" fill="#eb7682" />
+      <circle cx="803" cy="24" r="1.5" fill="#ffffff" opacity="0.6" />
+      <circle cx="940" cy="38" r="4" fill="#eb7682" />
+      <circle cx="1068" cy="29" r="1.5" fill="#0eb5dc" />
+      <circle cx="1142" cy="53" r="4" fill="#0eb5dc" />
+    </g>
+
+    <!-- Header Typography -->
+    <g id="typography">
+      <circle cx="54" cy="44" r="5" fill="#eb7682" />
+      <text x="68" y="56" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="38" font-weight="900" fill="#ffffff" letter-spacing="0.5">PaCIS</text>
+      <text x="69" y="81" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#0eb5dc" letter-spacing="1.6">PACHAUG COLLEGE INFORMATION SYSTEM</text>
+    </g>
+
+    <!-- Campus Skyline -->
+    <g id="skyline" stroke-linecap="round" stroke-linejoin="round">
+
+      <!-- 1. Left Administrative Hall -->
+      <g id="building-left">
+        <rect x="64" y="109" width="84" height="12" fill="#0f2036" stroke="#0eb5dc" stroke-width="1.5" />
+        <rect x="44" y="121" width="126" height="72" fill="#0c1829" stroke="#0eb5dc" stroke-width="1.5" />
+        <!-- Horizontal Facade Lines -->
+        <line x1="56" y1="138" x2="158" y2="138" stroke="#2c537a" stroke-width="1.5" />
+        <line x1="56" y1="152" x2="158" y2="152" stroke="#2c537a" stroke-width="1.5" />
+        <line x1="56" y1="166" x2="158" y2="166" stroke="#2c537a" stroke-width="1.5" />
+      </g>
+
+      <!-- 2. Classical Columned Hall -->
+      <g id="building-columns">
+        <!-- Main Body -->
+        <rect x="190" y="116" width="190" height="70" fill="#0c1829" stroke="#0eb5dc" stroke-width="1.5" />
+        <!-- Columns -->
+        <g stroke="#0eb5dc" stroke-width="1.5">
+          <line x1="216" y1="116" x2="216" y2="186" />
+          <line x1="244" y1="116" x2="244" y2="186" />
+          <line x1="272" y1="116" x2="272" y2="186" />
+          <line x1="300" y1="116" x2="300" y2="186" />
+          <line x1="328" y1="116" x2="328" y2="186" />
+          <line x1="356" y1="116" x2="356" y2="186" />
+        </g>
+        <!-- Base Steps -->
+        <rect x="184" y="186" width="202" height="7" fill="#0c1829" stroke="#ffffff" stroke-width="1.5" />
+        <!-- Pediment Roof -->
+        <polygon points="182,116 285,84 388,116" fill="#0f2036" stroke="#0eb5dc" stroke-width="1.5" />
+        <circle cx="285" cy="102" r="4.5" fill="#eb7682" />
+      </g>
+
+      <!-- 3. Campus Cottage / Academic House -->
+      <g id="building-house">
+        <rect x="401" y="122" width="136" height="71" fill="#0c1829" stroke="#0eb5dc" stroke-width="1.5" />
+        <polygon points="395,122 469,96 543,122" fill="#0f2036" stroke="#0eb5dc" stroke-width="1.5" />
+        <!-- Three Square Windows -->
+        <rect x="422" y="136" width="16" height="19" fill="#132946" stroke="#7fb3d5" stroke-width="1.2" />
+        <rect x="460" y="136" width="16" height="19" fill="#132946" stroke="#7fb3d5" stroke-width="1.2" />
+        <rect x="498" y="136" width="16" height="19" fill="#132946" stroke="#7fb3d5" stroke-width="1.2" />
+      </g>
+
+      <!-- 4. Central Clock Tower -->
+      <g id="clock-tower">
+        <!-- Flagpole & Pennant -->
+        <line x1="600" y1="20" x2="600" y2="32" stroke="#ffffff" stroke-width="1.5" />
+        <polygon points="600,21 616,24.5 600,28" fill="#eb7682" />
+        <!-- Spire Roof -->
+        <polygon points="564,61 600,32 636,61" fill="#10384f" stroke="#ffffff" stroke-width="1.8" />
+        <!-- Belfry Section -->
+        <rect x="568" y="61" width="64" height="23" fill="#0c1829" stroke="#0eb5dc" stroke-width="1.5" />
+        <!-- Main Tower Shaft -->
+        <rect x="558" y="84" width="84" height="109" fill="#0c1829" stroke="#ffffff" stroke-width="1.8" />
+        <!-- Clock Face -->
+        <circle cx="600" cy="108" r="16.5" fill="#0f2036" stroke="#0eb5dc" stroke-width="1.8" />
+        <polyline points="600,98 600,108 607,108" fill="none" stroke="#eb7682" stroke-width="2" />
+        <!-- Arched Entrance -->
+        <path d="M 584,193 L 584,158 A 16,16 0 0 1 616,158 L 616,193 Z" fill="#10253f" stroke="#0eb5dc" stroke-width="1.5" />
+      </g>
+
+      <!-- 5. Domed Library / Rotunda -->
+      <g id="building-dome">
+        <!-- Cupola & Finial -->
+        <circle cx="749" cy="43" r="3.5" fill="#eb7682" />
+        <rect x="740" y="47" width="18" height="10" fill="#0c1829" stroke="#ffffff" stroke-width="1.5" />
+        <!-- Main Dome -->
+        <path d="M 684,108 A 66,52 0 0 1 814,108 Z" fill="url(#dome-fill)" stroke="#0eb5dc" stroke-width="1.8" />
+        <!-- Main Rotunda Base -->
+        <rect x="668" y="108" width="164" height="85" fill="#0c1829" stroke="#ffffff" stroke-width="1.8" />
+        <!-- Three Arched Windows -->
+        <path d="M 692,166 L 692,135 A 11,12 0 0 1 714,135 L 714,166 Z" fill="#102a46" stroke="#0eb5dc" stroke-width="1.5" />
+        <path d="M 738,166 L 738,135 A 11,12 0 0 1 760,135 L 760,166 Z" fill="#102a46" stroke="#0eb5dc" stroke-width="1.5" />
+        <path d="M 784,166 L 784,135 A 11,12 0 0 1 806,135 L 806,166 Z" fill="#102a46" stroke="#0eb5dc" stroke-width="1.5" />
+      </g>
+
+      <!-- 6. Modern Glass Science Building -->
+      <g id="building-glass">
+        <!-- Roof Penthouse -->
+        <rect x="875" y="98" width="106" height="16" fill="#0c1829" stroke="#ffffff" stroke-width="1.5" />
+        <!-- Glass Curtain Wall -->
+        <rect x="852" y="114" width="150" height="79" fill="url(#glass-fill)" stroke="#0eb5dc" stroke-width="1.5" />
+        <!-- Grid Lines -->
+        <g stroke="#4b7b9e" stroke-width="1.2">
+          <!-- Vertical -->
+          <line x1="882" y1="114" x2="882" y2="193" />
+          <line x1="912" y1="114" x2="912" y2="193" />
+          <line x1="942" y1="114" x2="942" y2="193" />
+          <line x1="972" y1="114" x2="972" y2="193" />
+          <!-- Horizontal -->
+          <line x1="852" y1="134" x2="1002" y2="134" />
+          <line x1="852" y1="154" x2="1002" y2="154" />
+          <line x1="852" y1="174" x2="1002" y2="174" />
+        </g>
+      </g>
+
+      <!-- 7. Campus Observatory -->
+      <g id="building-observatory">
+        <!-- Observatory Dome -->
+        <path d="M 1054,124 A 34,30 0 0 1 1122,124 Z" fill="#102944" stroke="#0eb5dc" stroke-width="1.5" />
+        <!-- Telescope Slit & Beam -->
+        <path d="M 1086,94 L 1106,113" stroke="#eb7682" stroke-width="2" />
+        <path d="M 1094,97 L 1110,113" stroke="#0eb5dc" stroke-width="1.2" />
+        <!-- Base Building -->
+        <rect x="1022" y="124" width="130" height="69" fill="#0c1829" stroke="#ffffff" stroke-width="1.8" />
+        <!-- Three Horizontal Windows -->
+        <rect x="1042" y="142" width="22" height="12" fill="#163b5c" />
+        <rect x="1076" y="142" width="22" height="12" fill="#163b5c" />
+        <rect x="1110" y="142" width="22" height="12" fill="#163b5c" />
+      </g>
+
+    </g>
+
+    <!-- Campus Trees / Bushes -->
+    <g id="foliage" fill="#0c1829" stroke="#0eb5dc" stroke-width="1.5">
+      <circle cx="178" cy="176" r="14" />
+      <circle cx="387" cy="178" r="13" />
+      <circle cx="546" cy="180" r="11" />
+      <circle cx="655" cy="178" r="13" />
+      <circle cx="841" cy="176" r="14" />
+      <circle cx="1012" cy="179" r="12" />
+    </g>
+
+    <!-- Ground Baseline -->
+    <rect id="ground" x="0" y="193" width="1200" height="7" fill="#0eb5dc" />
+  </g>
+</svg>
