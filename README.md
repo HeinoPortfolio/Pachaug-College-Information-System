@@ -4,7 +4,7 @@
 
 A self-contained, 100% offline-first Flutter mobile application designed to help college students organize their semester syllabi, track upcoming assessments, manage study notes, and filter weekly deadlines without relying on slow web portals.
 
-ℹ️ This is a personal project and is not intended to be a project for true production. It is designed and laid out as a way to prove ability and skills in various areas.
+ℹ️ **Portfolio Case Study:** Built from the ground up to demonstrate full-lifecycle software engineering—from business analysis and requirements gathering to offline-first mobile architecture.
 
 ## Key Features
 > 🔵 **100% Offline-First Storage:** Access all course details, class schedules, and exam types locally on your device with zero external APIs. <br>
