@@ -43,6 +43,7 @@ cd Pachaug-College-Information-System
 * [x] Business Requirements Document (`BRD`)
 * [x] Project Charter
 * [x] Software Requirements Specification (`SRS`)
+* [x] Relational Schema
 * [ ] System Architecture & Data Design (`SDD`)
 * [ ] Core Implementation
 
