@@ -38,12 +38,12 @@ cd Pachaug-College-Information-System
 ```
 
 ## Project Status
-* [x] Wiki Documentation Pipeline & Skeleton Setup
-* [x] Operational Scenario
-* [x] Business Requirements Document (`BRD`)
-* [x] Project Charter
-* [x] Software Requirements Specification (`SRS`)
-* [x] Relational Schema
-* [x] System Architecture & Data Design (`SDD`)
+* ✅ Wiki Documentation Pipeline & Skeleton Setup
+* ✅ Operational Scenario
+* ✅ Business Requirements Document (`BRD`)
+* ✅ Project Charter
+* ✅ Software Requirements Specification (`SRS`)
+* ✅ Relational Schema
+* ✅ System Architecture & Data Design (`SDD`)
 * [ ] Core Implementation
 
