@@ -44,6 +44,6 @@ cd Pachaug-College-Information-System
 * [x] Project Charter
 * [x] Software Requirements Specification (`SRS`)
 * [x] Relational Schema
-* [ ] System Architecture & Data Design (`SDD`)
+* [x] System Architecture & Data Design (`SDD`)
 * [ ] Core Implementation
 
