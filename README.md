@@ -16,7 +16,6 @@ A self-contained, 100% offline-first Flutter mobile application designed to help
 ## Pre-Code Documentation Pipeline
 All specifications are hosted in the **[Project Wiki](https://github.com/HeinoPortfolio/Pachaug-College-Information-System/wiki)**:
 
->
 > **[Business Case](https://github.com/HeinoPortfolio/Pachaug-College-Information-System/wiki/Business-Case:-Pachaug-College-Information-System)** <br>
 > **[Project Charter](https://github.com/HeinoPortfolio/Pachaug-College-Information-System/wiki/Project-Charter)** <br>
 > **[Operational Scenario](https://github.com/HeinoPortfolio/Pachaug-College-Information-System/wiki/OPerational-Scenario)** <br> 
@@ -42,9 +41,10 @@ cd Pachaug-College-Information-System.wiki
 
 ## Project Status
 * ✅ Wiki Documentation Pipeline & Skeleton Setup
+* ✅ Business Case
+* ✅ Project Charter
 * ✅ Operational Scenario
 * ✅ Business Requirements Document (`BRD`)
-* ✅ Project Charter
 * ✅ Software Requirements Specification (`SRS`)
 * ✅ Relational Schema
 * ✅ System Architecture & Data Design (`SDD`)
