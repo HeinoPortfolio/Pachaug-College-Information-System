@@ -49,5 +49,6 @@ cd Pachaug-College-Information-System.wiki
 * ✅ Software Requirements Specification (`SRS`)
 * ✅ Relational Schema
 * ✅ System Architecture & Data Design (`SDD`)
+* ✅ Test Plan & Traceability Matrix
 * [ ] Core Implementation
 
