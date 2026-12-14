@@ -32,6 +32,9 @@ All specifications are hosted in the **[Project Wiki](https://github.com/HeinoPo
 > ⚪ **Platform Integrations:** Native OS Notifications, Calendar Date Pickers, and Native Email Client <br>
 
 ## Getting Started
+
+> To download the documentation only use the command below.
+
 ```bash
 git clone https://github.com/HeinoPortfolio/Pachaug-College-Information-System.wiki.git
 cd Pachaug-College-Information-System
