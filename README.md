@@ -37,7 +37,7 @@ All specifications are hosted in the **[Project Wiki](https://github.com/HeinoPo
 
 ```bash
 git clone https://github.com/HeinoPortfolio/Pachaug-College-Information-System.wiki.git
-cd Pachaug-College-Information-System
+cd Pachaug-College-Information-System.wiki
 ```
 
 ## Project Status
