@@ -21,6 +21,7 @@ All specifications are hosted in the **[Project Wiki](https://github.com/HeinoPo
 > **[Operational Scenario](https://github.com/HeinoPortfolio/Pachaug-College-Information-System/wiki/OPerational-Scenario)** <br> 
 > **[Business Requirements Document (BRD)](https://github.com/HeinoPortfolio/Pachaug-College-Information-System/wiki/Business-Requirements)** <br> 
 > **[Software Requirements Specification (SRS)](https://github.com/HeinoPortfolio/Pachaug-College-Information-System/wiki/Software-Requirements-Specification)** <br>
+> **[Relational Schema](https://github.com/HeinoPortfolio/Pachaug-College-Information-System/wiki/Relational-Schema)** <br>
 > **[System Architecture & Data Design (SDD)](https://github.com/HeinoPortfolio/Pachaug-College-Information-System/wiki/System-Architecture-and-Data-Design)** <br>
 > **[Test Plan & Traceability Matrix](https://github.com/HeinoPortfolio/Pachaug-College-Information-System/wiki/Test-Plan-and-Traceability-Matrix)** <br>
 
