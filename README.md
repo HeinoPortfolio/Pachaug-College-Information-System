@@ -2,14 +2,14 @@
 
 # Pachaug College Information System (PaCIS)
 
-A self-contained, 100% offline-first Flutter mobile application designed to help college students organize their semester syllabi, track upcoming assessments, manage study notes, and filter weekly deadlines without relying on slow web portals.
+A self-contained, 100% offline-first Flutter mobile application designed to help college students organize their term syllabi, track upcoming assessments, manage study notes, and filter weekly deadlines without relying on slow web portals.
 
 ℹ️ **Portfolio Case Study:** Built from the ground up to demonstrate full-lifecycle software engineering—from business analysis and requirements gathering to offline-first mobile architecture.
 
 ## Key Features
 > 🔵 **100% Offline-First Storage:** Access all course details, class schedules, and exam types locally on your device with zero external APIs. <br>
 > 🔵 **Dual-Engine Local Persistence:** Organizes academic hierarchies in **SQLite** while storing fast study notes in **Hive**. <br>
-> 🔵 **Semester & Deadline Mapping:** View upcoming exams, project milestones, and coursework in a clean, week-by-week timeline. <br>
+> 🔵 **Term & Deadline Mapping:** View upcoming exams, project milestones, and coursework in a clean, week-by-week timeline. <br>
 > 🔵 **Quick Study Notes & Sharing:** Jot down lecture notes and share them directly via native email to classmates with a single tap. <br>
 > 🔵 **Privacy & Simplicity:** Protected behind a local profile with zero cloud dependencies or cluttered logins. <br>
 
@@ -24,6 +24,8 @@ All specifications are hosted in the **[Project Wiki](https://github.com/HeinoPo
 > **[Relational Schema](https://github.com/HeinoPortfolio/Pachaug-College-Information-System/wiki/Relational-Schema)** <br>
 > **[System Architecture & Data Design (SDD)](https://github.com/HeinoPortfolio/Pachaug-College-Information-System/wiki/System-Architecture-and-Data-Design)** <br>
 > **[Test Plan & Traceability Matrix](https://github.com/HeinoPortfolio/Pachaug-College-Information-System/wiki/Test-Plan-and-Traceability-Matrix)** <br>
+> **Supporting Artifacts:** [User Persona (Leo)](https://github.com/HeinoPortfolio/Pachaug-College-Information-System/wiki/Leo-Persona), [Use Case Catalog (UC1–UC21)](https://github.com/HeinoPortfolio/Pachaug-College-Information-System/wiki/Use-Case-Catalog), [Domain Model](https://github.com/HeinoPortfolio/Pachaug-College-Information-System/wiki/Domain-Model), [Relational Schema & Security](https://github.com/HeinoPortfolio/Pachaug-College-Information-System/wiki/Relational-Schema), [Architecture Diagram](https://github.com/HeinoPortfolio/Pachaug-College-Information-System/wiki/Architecture-Diagram), and [UI Wireframes & Prototypes](https://github.com/HeinoPortfolio/Pachaug-College-Information-System/wiki/UI-Wireframes)
+
 
 ## Tech Stack
 > ⚪ **Framework:** Flutter (Dart) <br>
@@ -50,5 +52,7 @@ cd Pachaug-College-Information-System.wiki
 * ✅ Relational Schema
 * ✅ System Architecture & Data Design (`SDD`)
 * ✅ Test Plan & Traceability Matrix
+* ✅ User Persona (Leo) & Use Case Catalog (UC1–UC21)
+* ✅ Domain Model, Relational Schema & Security, Architecture Diagram, & UI Wireframes
 * [ ] Core Implementation
 
