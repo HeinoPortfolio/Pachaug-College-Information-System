@@ -33,7 +33,7 @@ All specifications are hosted in the **[Project Wiki](https://github.com/HeinoPo
 
 ## Getting Started
 
-> To download the documentation only use the command below.
+> To download the documentation, only use the commands below.
 
 ```bash
 git clone https://github.com/HeinoPortfolio/Pachaug-College-Information-System.wiki.git
