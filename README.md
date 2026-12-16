@@ -53,6 +53,6 @@ cd Pachaug-College-Information-System.wiki
 * ✅ System Architecture & Data Design (`SDD`)
 * ✅ Test Plan & Traceability Matrix
 * ✅ User Persona (Leo) & Use Case Catalog (UC1–UC21)
-* ✅ Domain Model, Relational Schema & Security, Architecture Diagram, & UI Wireframes
+* ✅ Domain Model, Architecture Diagram, & UI Wireframes
 * [ ] Core Implementation
 
