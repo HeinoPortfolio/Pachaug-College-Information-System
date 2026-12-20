@@ -78,5 +78,6 @@ cd Pachaug-College-Information-System.wiki
 * ✅ Test Plan & Traceability Matrix
 * ✅ User Persona (Leo) & Use Case Catalog (UC1–UC21)
 * ✅ Domain Model, Architecture Diagram, & UI Wireframes
+* ✅ Test Playbooks & End-User Manual (`PACIS-PLAY-001` & `PACIS-MAN-001`)
 * [ ] Core Implementation
 
