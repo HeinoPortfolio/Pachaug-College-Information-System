@@ -16,23 +16,38 @@ A self-contained, 100% offline-first Flutter mobile application designed to help
 ## Pre-Code Documentation Pipeline
 All specifications are hosted in the **[Project Wiki](https://github.com/HeinoPortfolio/Pachaug-College-Information-System/wiki)**:
 
+### 1. Initiation & Governance
+
 > **[Feasibility Study](https://github.com/HeinoPortfolio/Pachaug-College-Information-System/wiki/Feasibility-Study)**<br>
 > **[Business Case](https://github.com/HeinoPortfolio/Pachaug-College-Information-System/wiki/Business-Case:-Pachaug-College-Information-System)** <br>
 > **[Project Charter](https://github.com/HeinoPortfolio/Pachaug-College-Information-System/wiki/Project-Charter)** <br>
 > **[Statement of Work](https://github.com/HeinoPortfolio/Pachaug-College-Information-System/wiki/Statement-of-Work)**<br>
 > **[Stakeholder Register](https://github.com/HeinoPortfolio/Pachaug-College-Information-System/wiki/Stakeholder-Register)**<br>
 > **[Project Management Plan](https://github.com/HeinoPortfolio/Pachaug-College-Information-System/wiki/Project-Management-Plan)**<br>
+
+
+### 2. Discovery, Requirements & UX
+
+> **[User Persona (Leo)](https://github.com/HeinoPortfolio/Pachaug-College-Information-System/wiki/Leo-Persona)** <br>
 > **[Operational Scenario](https://github.com/HeinoPortfolio/Pachaug-College-Information-System/wiki/OPerational-Scenario)** <br> 
 > **[Business Requirements Document (BRD)](https://github.com/HeinoPortfolio/Pachaug-College-Information-System/wiki/Business-Requirements)** <br> 
 > **[Software Requirements Specification (SRS)](https://github.com/HeinoPortfolio/Pachaug-College-Information-System/wiki/Software-Requirements-Specification)** <br>
+> **[Use Case Catalog (UC1–UC21)](https://github.com/HeinoPortfolio/Pachaug-College-Information-System/wiki/Use-Case-Catalog)** <br>
+> **[UI Wireframes & Prototypes](https://github.com/HeinoPortfolio/Pachaug-College-Information-System/wiki/UI-Wireframes)** <br> 
+
+
+### 3. Architecture & Code Docs
+
+> **[Domain Model](https://github.com/HeinoPortfolio/Pachaug-College-Information-System/wiki/Domain-Model)** <br>
 > **[Relational Schema](https://github.com/HeinoPortfolio/Pachaug-College-Information-System/wiki/Relational-Schema)** <br>
 > **[System Architecture & Data Design (SDD)](https://github.com/HeinoPortfolio/Pachaug-College-Information-System/wiki/System-Architecture-and-Data-Design)** <br>
+> **[Architecture Diagram](https://github.com/HeinoPortfolio/Pachaug-College-Information-System/wiki/Architecture-Diagram)** <br>
+
+### 4. QA, Release & Closure
+
 > **[Test Plan & Traceability Matrix](https://github.com/HeinoPortfolio/Pachaug-College-Information-System/wiki/Test-Plan-and-Traceability-Matrix)** <br>
 > **[Test Playbooks & End-User Manual](https://github.com/HeinoPortfolio/Pachaug-College-Information-System/wiki/Test-Playbooks)** <br> 
 
-
-**Supporting Artifacts:** 
-> [User Persona (Leo)](https://github.com/HeinoPortfolio/Pachaug-College-Information-System/wiki/Leo-Persona), [Use Case Catalog (UC1–UC21)](https://github.com/HeinoPortfolio/Pachaug-College-Information-System/wiki/Use-Case-Catalog), [Domain Model](https://github.com/HeinoPortfolio/Pachaug-College-Information-System/wiki/Domain-Model), [Architecture Diagram](https://github.com/HeinoPortfolio/Pachaug-College-Information-System/wiki/Architecture-Diagram), and [UI Wireframes & Prototypes](https://github.com/HeinoPortfolio/Pachaug-College-Information-System/wiki/UI-Wireframes)
 
 
 ## Tech Stack
