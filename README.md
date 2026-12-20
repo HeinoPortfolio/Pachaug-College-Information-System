@@ -16,6 +16,7 @@ A self-contained, 100% offline-first Flutter mobile application designed to help
 ## Pre-Code Documentation Pipeline
 All specifications are hosted in the **[Project Wiki](https://github.com/HeinoPortfolio/Pachaug-College-Information-System/wiki)**:
 
+> **[Feasibility Study](https://github.com/HeinoPortfolio/Pachaug-College-Information-System/wiki/Feasibility-Study)**<br>
 > **[Business Case](https://github.com/HeinoPortfolio/Pachaug-College-Information-System/wiki/Business-Case:-Pachaug-College-Information-System)** <br>
 > **[Project Charter](https://github.com/HeinoPortfolio/Pachaug-College-Information-System/wiki/Project-Charter)** <br>
 > **[Statement of Work](https://github.com/HeinoPortfolio/Pachaug-College-Information-System/wiki/Statement-of-Work)**<br>
