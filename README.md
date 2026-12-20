@@ -21,6 +21,7 @@ All specifications are hosted in the **[Project Wiki](https://github.com/HeinoPo
 > **[Project Charter](https://github.com/HeinoPortfolio/Pachaug-College-Information-System/wiki/Project-Charter)** <br>
 > **[Statement of Work](https://github.com/HeinoPortfolio/Pachaug-College-Information-System/wiki/Statement-of-Work)**<br>
 > **[Stakeholder Register](https://github.com/HeinoPortfolio/Pachaug-College-Information-System/wiki/Stakeholder-Register)**<br>
+> **[Project Management Plan](https://github.com/HeinoPortfolio/Pachaug-College-Information-System/wiki/Project-Management-Plan)**<br>
 > **[Operational Scenario](https://github.com/HeinoPortfolio/Pachaug-College-Information-System/wiki/OPerational-Scenario)** <br> 
 > **[Business Requirements Document (BRD)](https://github.com/HeinoPortfolio/Pachaug-College-Information-System/wiki/Business-Requirements)** <br> 
 > **[Software Requirements Specification (SRS)](https://github.com/HeinoPortfolio/Pachaug-College-Information-System/wiki/Software-Requirements-Specification)** <br>
