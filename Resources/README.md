@@ -1,6 +1,8 @@
-# Resources
+# PaCIS Documentation & Visual Resources
 
-This directory contains documentation, visual assets, and reference materials for the **Pachaug College Information System**.
+This directory houses the supporting PDF artifacts, visual assets, and reference documents for the **Pachaug College Information System (PaCIS)**—a 100% offline-first Flutter/Dart mobile application. 
+
+These materials supplement the full SDLC specifications hosted in the main **Project Wiki**.
 
 ## Directory Structure
 
@@ -14,15 +16,16 @@ Resources/
 └── Webpages.pdf
 ```
 
-## Contents
+## Folder & File Breakdown
 
-### Folders
-* **`Images/`** – Contains project images, screenshots, or visual assets.
-* **`Resources/`** – Subfolder housing additional supporting files.
+### Subdirectories
+* **`Images/`** – Visual assets used across the repository and documentation, including the main project banner (`Banner.png`), UI wireframes, and architecture diagrams.
+* **`Resources/`** – Nested directory containing supplementary reference materials and supporting project files.
 
-### Files
-* **`Online_Resources.pdf`** – Reference document listing external or online resources.
-* **`README.md`** – Documentation file providing an overview of this folder.
-* **`User Guide.pdf`** – Instructions and documentation for operating the system.
-* **`Webpages.pdf`** – Visual references or exports of the system's web pages.
+### Documentation & Artifacts
+* **`User Guide.pdf`** – Exported copy of the PaCIS End-User Manual (`PACIS-MAN-001`), providing step-by-step instructions for navigating offline syllabi, assessments, and Hive study notes.
+* **`Online_Resources.pdf`** – Compiled reference list of external documentation, Flutter/Dart tools, and research sources used during the pre-code governance phase.
+* **`Webpages.pdf`** – Archived visual captures and reference exports of web-based documentation or portal comparisons.
+* **`README.md`** – Directory overview and index for the `Resources/` folder.
+
 
