@@ -6,7 +6,7 @@ A self-contained, 100% offline-first Flutter mobile application designed to help
 
 ℹ️ **Portfolio Case Study:** Built from the ground up to demonstrate full-lifecycle software engineering—from business analysis and requirements gathering to offline-first mobile architecture.
 
-ℹ️ Code for the project is stored in a separate repository from the documentation.   **To view the project code click the link below** 
+ℹ️ Code for the project is stored in a separate repository from the documentation.   **To view the project code click the link below:** 
  - **[Code Repository](https://github.com/HeinoPortfolio/PaCIS-code)** <br>
 
 ## Key Features
