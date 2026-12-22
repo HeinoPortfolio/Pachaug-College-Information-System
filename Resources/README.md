@@ -29,3 +29,4 @@ Resources/
 * **`README.md`** – Directory overview and index for the `Resources/` folder.
 
 
+> **[Main Directory README.md](https://github.com/HeinoPortfolio/Pachaug-College-Information-System)** – High-level project summary and documentation.
